@@ -31,6 +31,8 @@
 #
 # Cluster members are refused by default: corosync and the other nodes need
 # fixed addresses, so give those hosts a static IP or a DHCP reservation.
+#
+# SPDX-License-Identifier: MIT
 
 set -euo pipefail
 

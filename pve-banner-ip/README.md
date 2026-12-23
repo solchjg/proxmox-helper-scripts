@@ -107,4 +107,4 @@ If the address changes but nothing is logged, check that the interface in `/etc/
 
 ## Testing
 
-Tested in an Ubuntu 24.04 sandbox with systemd, real `dhclient` and `dhcpcd` lease changes, and a stand-in for `pvebanner`. Not yet tested on a real Proxmox VE host.
+Tested in an Ubuntu 24.04 sandbox with systemd, real `dhclient` and `dhcpcd` lease changes, and a stand-in for `pvebanner`. Also installed once on a real Proxmox VE host without errors, with one basic test passing; wider testing on real hosts is still limited.
